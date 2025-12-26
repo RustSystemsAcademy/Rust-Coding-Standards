@@ -1,0 +1,10 @@
+ Example: treat pedantic and nursery lints as warnings or allowlists them
+warns = [
+    "clippy::pedantic",
+    "clippy::nursery",
+]
+
+# Example: you can ignore some noisy lints project-wide
+allow = [
+    "clippy::module_name_repetitions",
+]
